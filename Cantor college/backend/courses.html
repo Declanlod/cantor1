@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Courses | Cantor College</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+<h1>Courses Offered</h1>
+
+{% for course in courses %}
+  <p>
+    <strong>{{ course.name }}</strong> – {{ course.department }}
+  </p>
+{% endfor %}
+
+</body>
+</html>
